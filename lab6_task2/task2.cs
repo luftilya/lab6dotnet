@@ -2,7 +2,7 @@
 using ConsoleMenuLib;
 using ConsoleHelpInputToolsLib;
 
-namespace Lab6Task2;
+namespace ConsoleOfTask2;
 
 public class Task2
 {

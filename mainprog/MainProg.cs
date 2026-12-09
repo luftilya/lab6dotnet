@@ -1,9 +1,14 @@
 using BucketsWithApplesLib;
 using HumansLib;
+
 using ConsoleMenuLib;
-using Lab6Task1;
-using Lab6Task2;
-using Lab6Task3;
+
+using ConsoleOfTask1;
+using ConsoleOfTask2;
+using ConsoleOfTask3;
+using WinFormsOfTask1;
+using WinFormsOfTask2;
+using WinFormsOfTask3;
 
 using System.Text;
 

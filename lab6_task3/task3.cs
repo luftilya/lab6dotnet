@@ -2,7 +2,7 @@
 
 using System.Collections;
 
-namespace Lab6Task3;
+namespace ConsoleOfTask3;
 
 public class Task3
 {

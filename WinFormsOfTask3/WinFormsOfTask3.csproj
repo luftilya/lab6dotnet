@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Update="FormOf3.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="SubFormsOf3\FormOfAdd.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="SubFormsOf3\FormOfChange.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="SubFormsOf3\FormOfDel.cs">
+			<SubType>Form</SubType>
+		</Compile>
+	</ItemGroup>
+
+</Project>

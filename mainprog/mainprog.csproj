@@ -7,30 +7,27 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>lab6</AssemblyName>
-    <ApplicationIcon>SelfIcon.ico</ApplicationIcon>
+    <ApplicationIcon>cool-icon-labs.ico</ApplicationIcon>
+    <AssemblyVersion>1</AssemblyVersion>
+    <FileVersion>1</FileVersion>
+    <RootNamespace>MainProg</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Form1.cs" />
-    <Compile Remove="Form1.Designer.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <EmbeddedResource Remove="Form1.resx" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Content Include="SelfIcon.ico" />
+    <Content Include="cool-icon-labs.ico" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\InterfaceLibs\ConsoleMenuLib\ConsoleMenuLib.csproj" />
-    <ProjectReference Include="..\baskets_and_apples\BucketsWithApples.csproj" />
-    <ProjectReference Include="..\help_console_input_tools\ConsoleHelpInputTools.csproj" />
-    <ProjectReference Include="..\humans\Humans.csproj" />
-    <ProjectReference Include="..\lab6_task1\Lab6Task1.csproj" />
-    <ProjectReference Include="..\lab6_task2\Lab6Task2.csproj" />
-    <ProjectReference Include="..\lab6_task3\Lab6Task3.csproj" />
+    <ProjectReference Include="..\baskets_and_apples\BucketsWithApplesLib.csproj" />
+    <ProjectReference Include="..\help_console_input_tools\ConsoleHelpInputToolsLib.csproj" />
+    <ProjectReference Include="..\humans\HumansLib.csproj" />
+    <ProjectReference Include="..\lab6_task1\ConsoleOfTask1.csproj" />
+    <ProjectReference Include="..\lab6_task2\ConsoleOfTask2.csproj" />
+    <ProjectReference Include="..\lab6_task3\ConsoleOfTask3.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask1\WinFormsOfTask1.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask2\WinFormsOfTask2.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask3\WinFormsOfTask3.csproj" />
   </ItemGroup>
 
 </Project>
