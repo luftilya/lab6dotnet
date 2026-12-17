@@ -3,10 +3,11 @@
   <Project Path="baskets_and_apples/BucketsWithApplesLib.csproj" Id="0ba547c8-0af2-45e3-9b95-44ca844abfe3" />
   <Project Path="help_console_input_tools/ConsoleHelpInputToolsLib.csproj" Id="b32633c6-6d1b-4da2-acc1-d48ccb9c97d0" />
   <Project Path="humans/HumansLib.csproj" Id="eeedfc98-e922-4b43-b402-e80b92b0159a" />
+  <Project Path="Lab6InConsole/Lab6InConsole.csproj" Id="e5e6c8b0-d0fb-4278-8819-ede2ca958ba9" />
+  <Project Path="Lab6InWinForms/Lab6InWinForms.csproj" Id="323e9ddd-8c96-41f4-bfd1-681b0a463d5f" />
   <Project Path="lab6_task1/ConsoleOfTask1.csproj" Id="00545a67-c9f6-46af-8b1d-37d3c765a216" />
   <Project Path="lab6_task2/ConsoleOfTask2.csproj" Id="0a85e2df-4c19-4faa-ba0c-782cdead5fc3" />
   <Project Path="lab6_task3/ConsoleOfTask3.csproj" Id="982da9c0-9b02-4dcd-a538-a2bbabb3c6d1" />
-  <Project Path="mainprog/mainprog.csproj" />
   <Project Path="WinFormsOfTask1/WinFormsOfTask1.csproj" Id="e72a4dca-bb72-4c2c-a148-4a9a3b8e8ec9" />
   <Project Path="WinFormsOfTask2/WinFormsOfTask2.csproj" Id="0b8ea0a8-46ad-4b75-99cb-81e3fe34da3c" />
   <Project Path="WinFormsOfTask3/WinFormsOfTask3.csproj" Id="8744eb2a-0c01-432d-9738-5fd48aec9233" />
